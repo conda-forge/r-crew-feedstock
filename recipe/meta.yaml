@@ -3,7 +3,7 @@
 
 package:
   name: r-crew
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 42d0f6cbf42f41f912e5fb05372fcd7c1518da5dae8da2a69022b8df141aa6ec
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
